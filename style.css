@@ -1,0 +1,260 @@
+body {
+  margin: 0;
+  background-color: black;  /* soft light grey */
+  color: white;               /* dark text */
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(
+    to bottom, 
+    #000000 0%,      /* solid black at the top */
+    #000000 80%,     /* keep most of the page black */
+    rgba(255, 215, 0, 0.3) 100%  /* soft golden glow at the bottom */
+  );
+}
+
+h1{
+  color: gold;
+}
+html{
+  scroll-behavior: smooth;
+}
+.navbar {
+  position: sticky;
+  top: 0px;
+  z-index: 1000; /* ensures it stays on top */
+  background-color: rgba(75, 75, 75, 0.9); /* slightly transparent for blur */
+  backdrop-filter: blur(5px);
+
+}
+.specials{
+  width: auto;
+  height: auto;
+  margin: 10px;
+  border-radius: 15px; /* rounded corners */
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+}
+
+.food-item img{
+  margin: 10px;
+  border-radius: 15px; /* rounded corners */
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+}
+
+
+
+.navbar ul{
+  list-style: none;
+  background-color:#4B4B4B;
+  padding: 0;
+  margin: 0;
+
+  display: flex;
+  justify-content: center;
+  gap: 23px;
+}
+
+.navbar a{
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  display: block;
+  text-align: center;
+}
+
+.navbar a:hover{
+  background-color: #2B2B2B;
+  color: gold;
+}
+
+
+
+
+
+.specials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.food-item {
+  width: 300px;
+}
+
+.price {
+  float: right;
+}
+
+.food-item img {
+  width: 100%;
+  height: auto;
+}
+
+
+
+.menu-nav {
+  text-align: center;          /* centers the nav links horizontally */
+  margin: 20px 0;
+  font-weight: bold;
+  background-color: gold;
+  padding: 10px 0;             /* height for the nav bar */
+}
+
+.menu-nav a {
+  display: inline-block;       /* ensures each link stays horizontal with padding applied */
+  text-decoration: none;
+  color: #333;
+  padding: 8px 12px;
+  transition: color 0.3s;      /* smooth hover effect */
+}
+
+.menu-nav a:hover {
+  color: #ff6600;
+}
+
+
+
+table {
+  width: 80%;           
+  margin: 20px auto;    
+  border-collapse: collapse;
+  font-family: Arial, sans-serif; /* improves readability */
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+th {
+  font-size: 1.1em;
+  border-bottom: 2px solid #333;
+}
+
+td:nth-child(2) {
+  text-align: right;
+  font-weight: bold;
+  color: #d27d2d ; /* price highlight */
+}
+
+h2 {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px; /* adds spacing under title */
+}
+
+
+/* Optional: Small screen adjustments */
+@media screen and (max-width: 600px) {
+  table {
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .menu-nav a {
+    display: inline-block;
+    margin: 5px 0px;
+  } 
+  
+}
+.menu-content{
+  
+  width: auto;
+  height: auto;
+  border-radius: 15px; /* rounded corners */
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+  margin: 10px;
+}
+
+/* About Section */
+.about-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+  color: white;
+  border-radius: 15px; /* rounded corners */
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+  margin: 10px;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap; /* stacks on smaller screens */
+}
+
+.about-content img {
+  width: 300px;
+  height: auto;
+  border-radius: 15px; /* rounded corners */
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+}
+
+.about-content p {
+  max-width: 500px;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* Contact Section */
+.contact-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  border-radius: 15px; /* rounded corners */
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  margin: 10px 0;
+}
+
+.contact-form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 5px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.contact-form button {
+  padding: 12px 20px;
+  background-color: gold;
+  color: black;
+  border: none;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #e6b800;
+}
+
+
+
+
+
+
