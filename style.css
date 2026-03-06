@@ -31,13 +31,13 @@ html{
   height: auto;
   margin: 10px;
   border-radius: 15px; /* rounded corners */
-  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.9); /* golden glow */
 }
 
 .food-item img{
   margin: 10px;
   border-radius: 15px; /* rounded corners */
-  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.9); /* golden glow */
 }
 
 
@@ -59,6 +59,7 @@ html{
   padding: 15px;
   display: block;
   text-align: center;
+  font-weight: bold;
 }
 
 .navbar a:hover{
@@ -165,7 +166,7 @@ h2 {
   width: auto;
   height: auto;
   border-radius: 15px; /* rounded corners */
-  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.9); /* golden glow */
   margin: 10px;
 }
 
@@ -177,7 +178,7 @@ h2 {
   text-align: center;
   color: white;
   border-radius: 15px; /* rounded corners */
-  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.9); /* golden glow */
   margin: 10px;
 }
 
@@ -212,7 +213,7 @@ h2 {
   color: white;
   text-align: center;
   border-radius: 15px; /* rounded corners */
-  box-shadow: 0 0 15px rgba(255, 215, 0, 0.6); /* golden glow */
+  box-shadow: 0 0 40px rgba(255, 215, 0, 0.9); /* golden glow */
 }
 
 .contact-info p {
@@ -253,11 +254,30 @@ h2 {
   background-color: #e6b800;
 }
 
+
+/*Newly added*/
+
+/* Smooth animation for glowing boxes */
+.menu-content,
+.about-container,
+.contact-container,
+.specials {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.menu-content:hover,
+.about-container:hover,
+.contact-container:hover,
+.specials:hover {
+  transform: translateY(-5px); /* slight lift */
+  box-shadow: 0 0 35px rgba(255, 215, 0, 0.9); /* stronger golden glow */
+}
+
+
 .footer{
   font-weight: bold;
   color: #000;
 }
-
-
 
 
