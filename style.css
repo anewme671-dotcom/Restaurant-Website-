@@ -190,7 +190,6 @@ h2 {
   color: white;
   border-radius: 15px; /* rounded corners */
   box-shadow: 0 0 40px rgba(255, 215, 0, 0.9); /* golden glow */
-  margin: 10px;
 }
 
 .about-content {
@@ -213,7 +212,7 @@ h2 {
   max-width: 500px;
   font-size: 1.1rem;
   line-height: 1.6;
-  text-align: left;
+  text-align: center;
 }
 
 /* Contact Section */
