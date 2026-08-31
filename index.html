@@ -267,9 +267,13 @@
   <div class="contact-container">
     <h2>Contact Us</h2>
     <div class="contact-info">
-      <p><b>Address:</b> 123 Golden Street, Lagos, Nigeria</p>
+      <p><b>Address:</b> 13 Olowo-Okere Str, Ojodu, Lagos 101232</p>
       <p><b>Phone:</b> +234 800 123 4567</p>
       <p><b>Email:</b> info@goldenspoon.com</p>
+    </div>
+
+    <div class="map-container">
+      <a href="https://maps.app.goo.gl/WGeJnjw2bovA8PKG8" target="_blank" class="map-button">View Our Location on Google Maps</a>
     </div>
 
     <form class="contact-form">
@@ -289,21 +293,7 @@
     </p>
     </div>
   </footer>
-  <script>
-    document.querySelectorAll('a[href^="#"]').forEach((link) => {
-      link.addEventListener('click', (event) => {
-        const target = document.querySelector(link.getAttribute('href'));
-
-        if (!target) {
-          return;
-        }
-
-        event.preventDefault();
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        history.pushState(null, '', link.getAttribute('href'));
-      });
-    });
-  </script>
+  <script src="script.js"></script>
 </body>
 
 </html>
